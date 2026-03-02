@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "CodecampWpf": {
+      "commandName": "Project"
+    },
+    "CodecampConsole": {
+      "commandName": "Project",
+      "commandLineArgs": "--stat"
+    }
+  }
+}
